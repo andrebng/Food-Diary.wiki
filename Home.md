@@ -16,6 +16,9 @@ Run `pod install` to install Alamofire.
 
 ## Roadmap
 
+- Persistent storage of diary entries
+- Change weight and calories goal
+
 ## License
 
 Food-Diary is available under the MIT license. See the LICENSE file for more info.
